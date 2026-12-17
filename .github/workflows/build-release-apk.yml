@@ -11,7 +11,7 @@ on:
       version_label:
         description: 'Version label used in artifact names (e.g. v2.1.9)'
         required: false
-        default: 'v2.1.9'
+        default: 'v2.1.15'
 
 jobs:
   build:
@@ -162,6 +162,6 @@ jobs:
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: JMComic3-${{ inputs.version_label || 'v2.1.9' }}-${{ matrix.variant }}
+          name: JMComic3-${{ inputs.version_label || 'v2.1.15' }}-${{ matrix.variant }}
           path: app-release.apk
           if-no-files-found: error
