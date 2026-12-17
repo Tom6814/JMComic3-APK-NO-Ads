@@ -1,7 +1,10 @@
 {
-	"appId": "com.JMComic3.app",
+	"appId": "com.a7m3p9xv.t6qk2z8.app",
 	"appName": "JMComic3",
 	"webDir": "build",
+	"android": {
+		"adjustMarginsForEdgeToEdge": "force"
+	},
 	"server": {
 		"androidScheme": "http",
 		"cleartext": true
