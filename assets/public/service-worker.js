@@ -1,7 +1,7 @@
 /* eslint-disable no-restricted-globals */
-const CACHE_NAME = "offline-cache-v2.1.15";
-const OFFLINE_URL = "/offline.html?v=2.1.15";
-const FALLBACK_IMAGE = "/images/cover_default.jpg?v=2.1.15";
+const CACHE_NAME = "offline-cache-v2.1.17";
+const OFFLINE_URL = "/offline.html?v=2.1.17";
+const FALLBACK_IMAGE = "/images/cover_default.jpg?v=2.1.17";
 
 const PRECACHE_URLS = [OFFLINE_URL, FALLBACK_IMAGE];
 
